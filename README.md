@@ -135,9 +135,6 @@ I enjoy building complete software products from idea to deployment. My core wor
 <br/>
 
 ## 🚀 Featured Projects
-
-> 📌 **Note to self before publishing:** replace any remaining `YOUR_LIVE_LINK` / `YOUR_REPO_NAME` placeholders and thumbnail paths below with the real ones. See the checklist at the end of this section.
-
 <table>
 <tr>
 <td width="50%" valign="top">
